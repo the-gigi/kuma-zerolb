@@ -18,12 +18,12 @@
     "default": {
         "sh": {
             "hashes": [
-                "sha256:653227a7c41a284ec5302173fbc044ee817c7bad5e6e4d8d55741b9aeb9eb65b",
-                "sha256:e0b15b4ae8ffcd399bc8ffddcbd770a43c7a70a24b16773fbb34c001ad5d52af"
+                "sha256:0fbd42f1e8b11663c4a5f7b14f9ce860eb7a7a17167fe022a66b1295de6e7396",
+                "sha256:8843c51f1c76f2f373b2ed0ee00a6642d0d64eded8edb79671db78bfdc521bea"
             ],
             "index": "pypi",
             "markers": "python_full_version >= '3.8.1' and python_version < '4.0'",
-            "version": "==2.2.2"
+            "version": "==2.2.5"
         }
     },
     "develop": {}
